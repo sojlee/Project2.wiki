@@ -1,5 +1,4 @@
 # Welcome to the Project2 wiki!
---------
 ## 함수 소개 
   - filestat1 ()
   - filestat2 ()
