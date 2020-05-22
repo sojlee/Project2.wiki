@@ -1,17 +1,27 @@
 # Welcome to the Project2 wiki!
 ## 함수 소개 
   - **filestat1 ()** <br>
-text1의 파일 정보를 가져오는 함수이다. stat 구조체 중 하나인 stat1에 저장된다. stat함수에 인자로 text1과 stat1을 넣어, text1의 파일정보를 가져와 stat1에 저장한다. 
-  - **filestat2 ()**
-text2의 파일 정보를 가져오는 함수이다. stat 구조체 중 하나인 stat2에 저장된다. stat함수에 인자로 text2과 stat2을 넣어, text2의 파일정보를 가져와 stat2에 저장한다. 
+text1의 파일 정보를 가져오는 함수이다. stat 구조체 포인터 중 하나인 stat1에 저장된다. 
+stat함수에 인자로 text1과 stat1을 넣어, text1의 파일정보를 가져와 stat1에 저장한다. 
+  - **filestat2 ()**<br>
+text2의 파일 정보를 가져오는 함수이다. stat 구조체 포인터 중 하나인 stat2에 저장된다. 
+stat함수에 인자로 text2과 stat2을 넣어, text2의 파일정보를 가져와 stat2에 저장한다. 
   - **filetime1 ()** <br>
 text1의 시간 정보를 가져오는 함수로, struct tm* 형식의 time1에 저장된다.
 그 후에 int형 전역변수인 time1_tm_mon, time1_tm_mday, time1_tm_hour, time1_tm_min에 
 time1의 멤버변수인 tm_mon, tm_mday, tm_hour, tm_min을 저장한다. 
   - **filetime2 ()** <br>
 text2의 시간 정보를 가져오는 함수로, struct tm* 형식의 time2에 저장된다.
-  - **sizecmp ()**
+  - **sizecmp ()**<br>
+text1, text2의 크기를 비교하는 함수이다. stat structure의 off_t st_size를 사용하여 크기 정보를 가져온다. 
+text1의 크기가 크다면 text1 is bigger를 출력한다.
+text2의 크기가 크다면 text2 is bigger를 출력한다.
+둘의 크기가 같다면 sizes are equal을 출력한다. 
   - **blockcmp ()**
+text1, text2의 블럭의 크기를 비교하는 함수이다. stat structure의 blkcnt_t st_blocks를 사용하여 블럭 크기 정보를 가져온다. 
+text1의 크기가 크다면 text1 is bigger를 출력한다.
+text2의 크기가 크다면 text2 is bigger를 출력한다.
+둘의 크기가 같다면 sizes are equal을 출력한다. 
   - **datecmp ()** <br>
 text1과 text2의 시간을 월, 일 단위로 비교하는 함수이다. <br>
 우선 date compare 문구를 출력한다. <br>
