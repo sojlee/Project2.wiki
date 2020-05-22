@@ -64,3 +64,8 @@ total 28 <br>
 -rwxrwxrwx 1 pgm pgm 17392 May 22 18:01 test <br>
 -rw-rw-rw- 1 pgm pgm    83 May 21 17:32 text1 <br>
 -rw-rw-rw- 1 pgm pgm  1504 May 21 17:48 text2 <br>
+
+ls -l의 결과 text2의 파일 크기가 text1의 파일 크기보다 크다.<br>
+또한, text1과 text2의 date는 같으나, time은 text1이 14분 가량 일찍 수정되었다.<br>
+
+따라서 main.c를 수행한 결과와 일치한다. 
