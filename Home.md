@@ -31,7 +31,7 @@ text1과 text2의 시간을 시, 분 단위로 비교하는 함수이다. <br>
 ## 결과 안내
 콘솔창에 **./test**를 입력한 후에 **ls -l**을 입력해 text1과 text2의 size, 시간 정보를 비교하면서 확인한다.
 
-밑은 그 예이다.
+밑은 그 예이다. <br>
 pgm@PGM-notebook:~/soften2/Project2$ ./test <br>
 size compare <br>
 text2 is bigger.
