@@ -1,7 +1,9 @@
 # Welcome to the Project2 wiki!
 ## 함수 소개 
-  - **filestat1 ()**
+  - **filestat1 ()** <br>
+text1의 파일 정보를 가져오는 함수이다. stat 구조체 중 하나인 stat1에 저장된다. stat함수에 인자로 text1과 stat1을 넣어, text1의 파일정보를 가져와 stat1에 저장한다. 
   - **filestat2 ()**
+text2의 파일 정보를 가져오는 함수이다. stat 구조체 중 하나인 stat2에 저장된다. stat함수에 인자로 text2과 stat2을 넣어, text2의 파일정보를 가져와 stat2에 저장한다. 
   - **filetime1 ()** <br>
 text1의 시간 정보를 가져오는 함수로, struct tm* 형식의 time1에 저장된다.
 그 후에 int형 전역변수인 time1_tm_mon, time1_tm_mday, time1_tm_hour, time1_tm_min에 
